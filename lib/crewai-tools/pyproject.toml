@@ -42,7 +42,7 @@ composio-core = [
     "composio-core>=0.6.11.post1",
 ]
 browserbase = [
-    "browserbase>=1.0.5",
+    "browserbase>=1.15.0",
 ]
 weaviate-client = [
     "weaviate-client>=4.10.2",
