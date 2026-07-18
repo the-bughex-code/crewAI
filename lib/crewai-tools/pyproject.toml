@@ -80,7 +80,7 @@ snowflake = [
     "snowflake-sqlalchemy>=1.7.3",
 ]
 singlestore = [
-    "singlestoredb>=1.12.4",
+    "singlestoredb>=1.17.0",
     "SQLAlchemy>=2.0.40",
 ]
 exa-py = [
